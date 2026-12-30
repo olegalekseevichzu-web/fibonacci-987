@@ -1,0 +1,10 @@
++ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Build completed successfully (8109 jobs).
+OMA.S_oeis_a273003.main : IsGreatest {x | ∃ n, Nat.fib n = x ∧ IsDescendingDigits x} 987
+'Matveev.matveev_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib987.blockGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.prefixVerified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.suffixVerified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a273003.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified A273003: OMA.S_oeis_a273003.main

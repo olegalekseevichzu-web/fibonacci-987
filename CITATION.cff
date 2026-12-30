@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this formal proof using the metadata below. See README.md for individual contributions."
+title: "987 is the largest Fibonacci number with nonincreasing decimal digits"
+type: software
+authors:
+  - family-names: "Zubkov"
+    given-names: "Oleg Alekseevich"
+version: "0.1.0"
+license: Apache-2.0
+keywords:
+  - Fibonacci numbers
+  - Lean 4
+  - OEIS A273003
+  - formal verification

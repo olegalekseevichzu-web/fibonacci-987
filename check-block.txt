@@ -1,0 +1,12 @@
+Matveev.matveev_real.{u_1} {K : Type u_1} [Field K] [NumberField K] (σ : K →+* ℝ) {n : ℕ} (hn : 0 < n) (α : Fin n → K)
+  (hα : ∀ (i : Fin n), 0 < σ (α i)) (b : Fin n → ℤ) (A : Fin n → ℝ)
+  (hA : ∀ (i : Fin n), Height.logHeight₁ (α i) ≤ A i ∧ |Real.log (σ (α i))| ≤ A i ∧ 0.16 ≤ A i) (B : ℝ)
+  (hB : ∀ (i : Fin n), |↑(b i)| ≤ B) (hΛ : ∏ i, α i ^ b i ≠ 1) :
+  have D := ↑(Module.finrank ℚ K);
+  -(Matveev.CReal n * D ^ 2 * (1 + Real.log D) * (1 + Real.log B) * ∏ i, A i) < Real.log |σ (∏ i, α i ^ b i) - 1|
+Fib987.blockGrowth : OMA.R_oeis_a273003_R1_H2_R1.H1
+OMA.prefixVerified : OMA.R_oeis_a273003_R1_H2_R1.H2
+'Matveev.matveev_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib987.blockGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.prefixVerified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a273003_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]

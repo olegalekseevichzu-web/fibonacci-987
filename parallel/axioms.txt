@@ -1,0 +1,3 @@
+'Matveev.matveev_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib987.blockGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a273003.main' depends on axioms: [propext, Classical.choice, Quot.sound]

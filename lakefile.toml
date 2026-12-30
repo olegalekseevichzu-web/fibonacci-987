@@ -1,0 +1,15 @@
+name = "Fibonacci987"
+version = "0.1.0"
+defaultTargets = ["Fibonacci987"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Matveev"
+git = "https://github.com/jcobosmeta/lean-matveev-theorem.git"
+rev = "4ecdc9f1dc6bac40a7f61ca41f620b176704e550"
+
+[[lean_lib]]
+name = "Fibonacci987"
