@@ -1,7 +1,7 @@
 # 987 is the largest Fibonacci number with nonincreasing decimal digits
 
 **Oleg Alekseevich Zubkov · Зубков Олег Алексеевич**  
-[Paper (PDF)](paper/Fibonacci987.pdf) · [Lean theorem](Fibonacci987.lean) · [Verification output](verification.txt) · [OEIS A273003](https://oeis.org/A273003)
+[Zenodo · DOI 10.5281/zenodo.25798733](https://doi.org/10.5281/zenodo.25798733) · [Paper (PDF)](paper/Fibonacci987.pdf) · [Lean theorem](Fibonacci987.lean) · [Verification output](verification.txt) · [OEIS A273003](https://oeis.org/A273003)
 
 **Theorem.** The largest Fibonacci number whose decimal digits are already in nonincreasing order is **987 = F₁₆**. Equal adjacent digits are allowed. The sequence starts with F₀ = 0 and F₁ = 1.
 

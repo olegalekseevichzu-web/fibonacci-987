@@ -6,6 +6,8 @@ authors:
   - family-names: "Zubkov"
     given-names: "Oleg Alekseevich"
 version: "0.1.0"
+doi: "10.5281/zenodo.25798733"
+repository-code: "https://github.com/olegalekseevichzu-web/fibonacci-987"
 license: Apache-2.0
 keywords:
   - Fibonacci numbers
